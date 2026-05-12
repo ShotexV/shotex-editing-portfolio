@@ -106,7 +106,7 @@ export default function VideoCard({
           animate={{ y: hovered ? 0 : 10, opacity: hovered ? 1 : 0 }}
           transition={{ duration: 0.25 }}
         >
-          <div className="flex flex-wrap gap-2 mb-3">
+          <div className="flex flex-wrap gap-2">
             {project.tags.map((tag) => (
               <span
                 key={tag}
@@ -122,9 +122,6 @@ export default function VideoCard({
               </span>
             ))}
           </div>
-          <h3 className="font-semibold text-sm leading-snug" style={{ color: "#F0EFF8" }}>
-            {project.title}
-          </h3>
         </motion.div>
       </div>
 
